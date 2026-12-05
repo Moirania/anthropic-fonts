@@ -28,7 +28,7 @@ Sans 之爽、Serif 之庄、Mono 之齐，三族并列，本为 Anthropic 自�
 ## 三、权界（请先读这一节）
 
 - 本仓非 Anthropic 官方仓库，亦非其授权发布点。
-- 原 README 自述 `personal use only`、`I do not own the rights`，权利归 Anthropic。
+- 上游自述 `personal use only`、`I do not own the rights`，权利归 Anthropic。
 - 仓库未附可识别的 LICENSE 文件；本页文字、徽章与标注均为信息性说明，不构成许可。
 - 再分发、商用、嵌入产品，须另行取得 Anthropic 授权。
 - 权利人如要求下架，即撤。
@@ -40,7 +40,7 @@ Sans 之爽、Serif 之庄、Mono 之齐，三族并列，本为 Anthropic 自�
 
 ## 五、来处
 
-- 上游：matthieuhuguet/anthropic-fonts（原自述全文保留于本仓 `README.md`）
+- 上游：matthieuhuguet/anthropic-fonts（原自述要句引于本仓 `README.md`）
 - 字形设计：Anthropic
 - 本仓：Moirania/anthropic-fonts，仅为镜像存档
 
