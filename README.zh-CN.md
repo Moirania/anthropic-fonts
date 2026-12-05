@@ -6,7 +6,7 @@
 
 ![stars](https://img.shields.io/github/stars/Moirania/anthropic-fonts?style=flat-square&label=stars) ![forks](https://img.shields.io/github/forks/Moirania/anthropic-fonts?style=flat-square&label=forks) ![last commit](https://img.shields.io/github/last-commit/Moirania/anthropic-fonts?style=flat-square&label=last%20commit)
 
-[English README](README.md) · [中文说明](README.zh-CN.md)
+[English README](README.md) · 本页为中文说明
 
 ---
 
